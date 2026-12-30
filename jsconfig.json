@@ -2,10 +2,10 @@
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "$lib": ["src/lib"],
-      "$lib/*": ["src/lib/*"]
+      "#lib": ["src/lib"],
+      "#lib/*": ["src/lib/*"]
     }
   },
-  "extends": "./.svelte-kit/tsconfig.json",
+  "extends": "$app/tsconfig",
   "include": ["src/**/*.d.ts", "src/**/*.js", "src/**/*.svelte", "src/**/*.svx"]
 }

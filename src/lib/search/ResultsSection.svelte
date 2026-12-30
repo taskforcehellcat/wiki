@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { searchResults } from '$lib/search/stores';
+  import { searchResults } from '#lib/search/stores.ts';
   import type { Hit, HitKind, PreviewChunk } from './.d.ts';
   import { resolve } from '$app/paths';
 
@@ -24,7 +24,7 @@
     return chunks;
   }
 
-  const asRoute = (link: string) => link as '/' | `/${string}/${string}`;
+  const asPath = (link: string) => link.slice(1) as `${string}/${string}`;
 
   let resultsOfKind: Array<Hit>;
 
@@ -68,7 +68,7 @@
     {#each resultsOfKind as hit, i (i)}
       <span class="breadcrumbs">
         {#each hit['breadcrumbs'] as crumb (crumb.link)}
-          <a href={resolve(asRoute(crumb.link))}>
+          <a href={resolve(asPath(crumb.link))}>
             {#each highlightText(crumb.display) as chunk, k (k)}
               {#if chunk.highlighted}<mark>
                   {chunk.text}

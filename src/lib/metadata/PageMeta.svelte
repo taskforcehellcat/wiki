@@ -1,20 +1,18 @@
 <script lang="ts">
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
 
-  let data = $page.data;
+  const data = $derived(page.data);
 
-  let title: string;
-  let dir = data.dirslug;
-  let article = data.articleslug;
-  let description = data.description ?? 'Artikel im TFHC Wiki';
+  const title = $derived(data.title);
+  const dir = $derived(data.dirslug);
+  const article = $derived(data.articleslug);
+  const description = $derived(data.description ?? 'Artikel im TFHC Wiki');
 
-  let url = `https://wiki.taskforcehellcat.de/${dir}/${article}`;
+  const url = $derived(`https://wiki.taskforcehellcat.de/${dir}/${article}`);
 
   // let thumbnailsUrl = `https://feature-opengraph.wiki.taskforcehellcat.de/images/thumbnails/`
   // use this in production:
-  let thumbnailsUrl = `https://wiki.taskforcehellcat.de/images/thumbnails/`;
-
-  $: title = $page.data.title;
+  const thumbnailsUrl = `https://wiki.taskforcehellcat.de/images/thumbnails/`;
 </script>
 
 <svelte:head>

@@ -1,6 +1,6 @@
 <script>
-  import SearchModal from '$lib/search/SearchModal.svelte';
-  import Keys from '$lib/wikitools/Keys.svelte';
+  import SearchModal from '#lib/search/SearchModal.svelte';
+  import Keys from '#lib/wikitools/Keys.svelte';
   import { searchInUse } from './stores';
 </script>
 

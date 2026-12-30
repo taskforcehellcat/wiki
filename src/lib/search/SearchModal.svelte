@@ -1,17 +1,17 @@
 <script lang="ts">
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
   import { onMount } from 'svelte';
   import { beforeNavigate } from '$app/navigation';
 
-  import { Search } from '$lib/search/engine';
-  import { searchInUse, searchResults } from '$lib/search/stores';
-  import ResultsSection from '$lib/search/ResultsSection.svelte';
-  import Notice from '$lib/notice/Notice.svelte';
+  import { Search } from '#lib/search/engine.ts';
+  import { searchInUse, searchResults } from '#lib/search/stores.ts';
+  import ResultsSection from '#lib/search/ResultsSection.svelte';
+  import Notice from '#lib/notice/Notice.svelte';
 
   let rawInput = '';
   let query: string; // holds the query
   let showResults: boolean; // whether the search bar is currently in use
-  let search = new Search($page.data.posts, $page.data.menu);
+  let search = new Search(page.data.posts, page.data.menu);
 
   $: query = rawInput.trim();
 

@@ -124,7 +124,7 @@ Images are saved in `/src/lib/images/[group]` where `[group]` is the name of the
 
 ```html
 <script>
-  import alphabet from '$lib/images/funketikette/alphabet.png';
+  import alphabet from '#lib/images/funketikette/alphabet.png';
 </script>
 ```
 
@@ -168,7 +168,7 @@ For slideshows you can use the slideshow component:
 
 ```html
 <script>
-  import Slideshow from '$lib/slideshow/Slideshow.svelte';
+  import Slideshow from '#lib/slideshow/Slideshow.svelte';
 </script>
 ```
 
@@ -178,9 +178,9 @@ A complete example might look like this:
 
 ```svelte
 <script lang="ts">
-  import Slideshow from '$lib/slideshow/Slideshow.svelte';
+  import Slideshow from '#lib/slideshow/Slideshow.svelte';
 
-  import leopard from '$lib/path/to/leopard.jpg';
+  import leopard from '#lib/path/to/leopard.jpg';
 </script>
 
 <Slideshow
@@ -239,7 +239,7 @@ Import and use the `Notice` component:
 
 ```html
 <script>
-  import Notice from '$lib/notice/Notice.svelte';
+  import Notice from '#lib/notice/Notice.svelte';
 </script>
 ```
 

@@ -5,10 +5,10 @@ nav_index: 6
 ---
 
 <script lang="ts">
-    import Keys from "$lib/wikitools/Keys.svelte";
-    import Tooltip from "$lib/wikitools/Tooltip.svelte";
-    import { layoutId } from '$lib/pickers/stores';
-    import Notice from '$lib/notice/Notice.svelte';
+    import Keys from "#lib/wikitools/Keys.svelte";
+    import Tooltip from "#lib/wikitools/Tooltip.svelte";
+    import { layoutId } from '#lib/pickers/stores.ts';
+    import Notice from '#lib/notice/Notice.svelte';
 </script>
 
 <Notice type="warning" dismissible>Diese Seite ist noch in Bearbeitung!</Notice>

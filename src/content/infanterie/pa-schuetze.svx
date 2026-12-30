@@ -5,7 +5,7 @@ nav_index: 4
 ---
 
 <script>
-    import Tooltip from "$lib/wikitools/Tooltip.svelte";
+    import Tooltip from "#lib/wikitools/Tooltip.svelte";
 </script>
 
 ## Rollenprofil

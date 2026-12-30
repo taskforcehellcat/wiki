@@ -5,9 +5,9 @@ nav_index: 4
 ---
 
 <script>
-    import operationsplan from '$lib/images/befehlsausgabe/graphischer_operationsplan.png';
-    import ExampleBox from "$lib/wikitools/ExampleBox.svelte";
-    import Tooltip from "$lib/wikitools/Tooltip.svelte";
+    import operationsplan from '#lib/images/befehlsausgabe/graphischer_operationsplan.png';
+    import ExampleBox from "#lib/wikitools/ExampleBox.svelte";
+    import Tooltip from "#lib/wikitools/Tooltip.svelte";
 </script>
 
 Die Befehlsausgabe ist ein wichtiger Bestandteil der Vorbereitungsphase vor einer Operation, in dem relevante Informationen zur Operationsdurchführung vergeben werden. Die Ausgabe der Informationen erfolgt nach dem militärischen Befehlsschema _Lage_, _Auftrag_ und _Durchführung_ (kurz LAD). Führungskräfte werden zusätzlich über die _Einsatz- und Führungsunterstützung_ (kurz LADEF) informiert.

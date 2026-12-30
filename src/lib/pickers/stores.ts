@@ -1,5 +1,5 @@
 import { writable } from 'svelte/store';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 
 function updateThemeColor() {
   // Wait a tick for the data-theme attribute to update the CSS variables

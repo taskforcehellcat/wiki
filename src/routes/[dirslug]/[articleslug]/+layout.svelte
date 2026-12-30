@@ -1,27 +1,27 @@
 <script lang="ts">
-  import Popup from '$lib/aprilfools/Popup.svelte';
+  import Popup from '#lib/aprilfools/Popup.svelte';
 
   import '../../../app.scss';
-  import { themeId } from '$lib/pickers/stores';
-  import '$lib/mdstyling/github.css';
-  import Searchbar from '$lib/search/Searchbar.svelte';
+  import { themeId } from '#lib/pickers/stores.ts';
+  import '#lib/mdstyling/github.css';
+  import Searchbar from '#lib/search/Searchbar.svelte';
 
   // --- themes ---
-  import ThemePicker from '$lib/pickers/ThemePicker.svelte';
+  import ThemePicker from '#lib/pickers/ThemePicker.svelte';
 
   // --- burger menu ---
-  import OpenMenuSVG from '$lib/burgermenu/openMenu.svelte';
-  import CloseMenuSVG from '$lib/burgermenu/closeMenu.svelte';
-  import TreeView from '$lib/nav/TreeView.svelte';
+  import OpenMenuSVG from '#lib/burgermenu/openMenu.svelte';
+  import CloseMenuSVG from '#lib/burgermenu/closeMenu.svelte';
+  import TreeView from '#lib/nav/TreeView.svelte';
 
   // --- id conversions ---
   import { afterUpdate, onMount } from 'svelte';
-  import { browser } from '$app/environment';
+  import { browser } from '$app/env';
 
   import { page } from '$app/state';
   import { resolve } from '$app/paths';
-  import PageMeta from '$lib/metadata/PageMeta.svelte';
-  import LayoutPicker from '$lib/pickers/LayoutPicker.svelte';
+  import PageMeta from '#lib/metadata/PageMeta.svelte';
+  import LayoutPicker from '#lib/pickers/LayoutPicker.svelte';
   import type { LayoutData } from './$types';
 
   import type { TreeItem } from '../../../app';
@@ -141,7 +141,7 @@
     children: dir.entries.map((article) => ({
       id: article.id,
       label: article.meta.title_short || article.meta.title,
-      href: resolve(`/${dir.id}/${article.id}`)
+      href: resolve(`${dir.id}/${article.id}`)
     }))
   }));
 </script>
@@ -209,6 +209,7 @@
         {/if}
         <div class="nav__overlay-group">
           <div class="nav__overlay-title">wiki</div>
+
           <TreeView items={wikiItems} onLinkClick={() => (isOpen = false)} />
         </div>
       </nav>
@@ -222,7 +223,7 @@
       </div>
 
       <content id="main-content" role="main" class="markdown-body">
-        <slot />
+        <slot></slot>
       </content>
 
       {#if page.status == 200}

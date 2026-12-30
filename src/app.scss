@@ -54,13 +54,15 @@
 }
 
 /* Mark external links */
-a[href]:not(:where(
-  [href^="#"],
-  [href=""],
-  [href^="/"]:not([href^="//"]),
-  [href*="//taskforcehellcat.de"],
-  [href*="//wiki.taskforcehellcat.de"]
-)) {
+a[href]:not(
+    :where(
+      [href^='#'],
+      [href=''],
+      [href^='/']:not([href^='//']),
+      [href*='//taskforcehellcat.de'],
+      [href*='//wiki.taskforcehellcat.de']
+    )
+  ) {
   &:after {
     font-family: 'Material Icons Round';
     content: 'launch';

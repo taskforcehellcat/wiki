@@ -1,6 +1,6 @@
 <script lang="ts">
   export let keys = '';
-  import { layoutId } from '$lib/pickers/stores';
+  import { layoutId } from '#lib/pickers/stores.ts';
   let keysArray = keys.split(',');
   keysArray = keysArray.map((key) => key.trim());
 

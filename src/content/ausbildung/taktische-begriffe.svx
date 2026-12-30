@@ -5,13 +5,13 @@ nav_index: 9
 ---
 
 <script>
-    import Notice from '$lib/notice/Notice.svelte';
+    import Notice from '#lib/notice/Notice.svelte';
 
     /* images */
-    import kampfrichtung_front from '$lib/images/taktische-begriffe/kampfrichtung_front.png'
-    import kampfrichtung_fluegel from '$lib/images/taktische-begriffe/kampfrichtung_fluegel.png'
-    import kampfrichtung_flanken from '$lib/images/taktische-begriffe/kampfrichtung_flanken.png'
-    import kampfrichtung_ruecken from '$lib/images/taktische-begriffe/kampfrichtung_ruecken.png'
+    import kampfrichtung_front from '#lib/images/taktische-begriffe/kampfrichtung_front.png'
+    import kampfrichtung_fluegel from '#lib/images/taktische-begriffe/kampfrichtung_fluegel.png'
+    import kampfrichtung_flanken from '#lib/images/taktische-begriffe/kampfrichtung_flanken.png'
+    import kampfrichtung_ruecken from '#lib/images/taktische-begriffe/kampfrichtung_ruecken.png'
 </script>
 
 <Notice type="warning" dismissible>Diese Seite ist noch in Bearbeitung!</Notice>

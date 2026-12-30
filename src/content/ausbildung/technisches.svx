@@ -5,19 +5,19 @@ nav_index: 8
 ---
 
 <script>
-    import Tooltip from "$lib/wikitools/Tooltip.svelte";
-    import launcher_server_browser from '$lib/images/technisches/launcher_server_browser.png';
-    import server_browser_mod_setup from '$lib/images/technisches/server_browser_mod_setup.png';
-    import launcher_direct_connect from '$lib/images/technisches/launcher_direct_connect.png';
-    import direct_connect_screen from '$lib/images/technisches/direct_connect_screen.png';
-    import teamspeak_bookmark_screen from '$lib/images/technisches/teamspeak_bookmark_screen.png';
-    import teamspeak_open_bookmarks from '$lib/images/technisches/teamspeak_open_bookmarks.png';
-    import teamspeak_use_bookmark from '$lib/images/technisches/teamspeak_use_bookmark.png';
-    import acre_installed from '$lib/images/technisches/acre_installed.png';
-    import discord_modpack_channel from '$lib/images/technisches/discord_modpack_channel.png';
-    import launcher_mod_drag_drop from '$lib/images/technisches/launcher_mod_drag_drop.png';
-    import launcher_select_modpack from '$lib/images/technisches/launcher_select_modpack.png';
-    import discord_launcher_check from '$lib/images/technisches/discord_launcher_check.png';
+    import Tooltip from "#lib/wikitools/Tooltip.svelte";
+    import launcher_server_browser from '#lib/images/technisches/launcher_server_browser.png';
+    import server_browser_mod_setup from '#lib/images/technisches/server_browser_mod_setup.png';
+    import launcher_direct_connect from '#lib/images/technisches/launcher_direct_connect.png';
+    import direct_connect_screen from '#lib/images/technisches/direct_connect_screen.png';
+    import teamspeak_bookmark_screen from '#lib/images/technisches/teamspeak_bookmark_screen.png';
+    import teamspeak_open_bookmarks from '#lib/images/technisches/teamspeak_open_bookmarks.png';
+    import teamspeak_use_bookmark from '#lib/images/technisches/teamspeak_use_bookmark.png';
+    import acre_installed from '#lib/images/technisches/acre_installed.png';
+    import discord_modpack_channel from '#lib/images/technisches/discord_modpack_channel.png';
+    import launcher_mod_drag_drop from '#lib/images/technisches/launcher_mod_drag_drop.png';
+    import launcher_select_modpack from '#lib/images/technisches/launcher_select_modpack.png';
+    import discord_launcher_check from '#lib/images/technisches/discord_launcher_check.png';
 </script>
 
 Auf dieser Seite sind die wichtigsten Vorkehrungen zur Teilnahme an unseren Spieltagen zusammengefasst.

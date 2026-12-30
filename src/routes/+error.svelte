@@ -1,16 +1,16 @@
 <script>
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
   import { resolve } from '$app/paths';
 </script>
 
 <div class="error-page">
-  <h1>Fehler {$page.status}</h1>
+  <h1>Fehler {page.status}</h1>
 
-  {#if $page.status == 404}
+  {#if page.status == 404}
     <p>Diese Seite existiert nicht.</p>
   {/if}
 
-  {#if $page.status == 500}
+  {#if page.status == 500}
     <p>
       Irgendwas ist bei uns schiefgelaufen, das hätte nicht passieren sollen.
     </p>

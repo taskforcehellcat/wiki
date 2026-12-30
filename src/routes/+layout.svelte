@@ -1,5 +1,5 @@
 <script>
-  import { searchInUse } from '$lib/search/stores';
+  import { searchInUse } from '#lib/search/stores.ts';
 
   // use ctrl + k to bring up search
   if (typeof window === 'object') {

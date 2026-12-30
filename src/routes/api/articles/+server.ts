@@ -1,7 +1,6 @@
-import { fetchMarkdownPosts } from '$lib/utils';
-import { json } from '@sveltejs/kit';
+import { fetchMarkdownPosts } from '#lib/utils/index.ts';
 
 export const GET = async () => {
   const allPosts = await fetchMarkdownPosts();
-  return json(allPosts);
+  return Response.json(allPosts);
 };

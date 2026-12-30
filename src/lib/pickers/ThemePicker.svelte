@@ -1,6 +1,6 @@
 <script lang="ts">
-  import { browser } from '$app/environment';
-  import { themeId } from '$lib/pickers/stores';
+  import { browser } from '$app/env';
+  import { themeId } from '#lib/pickers/stores.ts';
   import { slide } from 'svelte/transition';
 
   export let location = '';

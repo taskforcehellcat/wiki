@@ -5,8 +5,8 @@ nav_index: 3
 ---
 
 <script>
-    import ExampleBox from "$lib/wikitools/ExampleBox.svelte";
-    import Tooltip from "$lib/wikitools/Tooltip.svelte";
+    import ExampleBox from "#lib/wikitools/ExampleBox.svelte";
+    import Tooltip from "#lib/wikitools/Tooltip.svelte";
 </script>
 
 Diese Seite beschäftigt sich mit dem Aufrechterhalten des Blutkreislaufes.

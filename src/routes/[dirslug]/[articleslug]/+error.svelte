@@ -1,11 +1,11 @@
 <script>
-  import { page } from '$app/stores';
+  import { page } from '$app/state';
 </script>
 
 <div class="error-page">
-  <h1>Fehler {$page.status}</h1>
+  <h1>Fehler {page.status}</h1>
 
-  {#if $page.status == 404}
+  {#if page.status == 404}
     <p>Diesen Artikel konnten wir nicht finden.</p>
     <p>
       Wenn du glaubst, er sollte existieren, lass es uns wissen: <a
@@ -17,7 +17,7 @@
     </p>
   {/if}
 
-  {#if $page.status == 500}
+  {#if page.status == 500}
     <p>
       Irgendwas ist bei uns schiefgelaufen, das hätte nicht passieren sollen.
     </p>

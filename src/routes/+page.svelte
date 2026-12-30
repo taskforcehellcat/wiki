@@ -4,17 +4,17 @@
 
   import { onMount } from 'svelte';
   import '../app.scss';
-  import ThemePicker from '$lib/pickers/ThemePicker.svelte';
-  import LayoutPicker from '$lib/pickers/LayoutPicker.svelte';
-  import TreeView from '$lib/nav/TreeView.svelte';
-  import { themeId } from '$lib/pickers/stores';
+  import ThemePicker from '#lib/pickers/ThemePicker.svelte';
+  import LayoutPicker from '#lib/pickers/LayoutPicker.svelte';
+  import TreeView from '#lib/nav/TreeView.svelte';
+  import { themeId } from '#lib/pickers/stores.ts';
 
-  import { Search } from '$lib/search/engine';
-  import { searchInUse, searchResults } from '$lib/search/stores';
+  import { Search } from '#lib/search/engine.ts';
+  import { searchInUse, searchResults } from '#lib/search/stores.ts';
   import { beforeNavigate } from '$app/navigation';
 
   import { resolve } from '$app/paths';
-  import Searchbar from '$lib/search/Searchbar.svelte';
+  import Searchbar from '#lib/search/Searchbar.svelte';
 
   $: wikiItems = data.menu.map((dir) => ({
     id: dir.id,
@@ -22,7 +22,7 @@
     children: dir.entries.map((article) => ({
       id: article.id,
       label: article.meta.title_short || article.meta.title,
-      href: resolve(`/${dir.id}/${article.id}`)
+      href: resolve(`${dir.id}/${article.id}`)
     }))
   }));
 

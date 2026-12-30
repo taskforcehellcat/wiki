@@ -5,10 +5,10 @@ nav_index: 2
 ---
 
 <script lang="ts">
-    import Tooltip from "$lib/wikitools/Tooltip.svelte";
-    import alphabet from '$lib/images/funketikette/alphabet.png';
-    import Keys from "$lib/wikitools/Keys.svelte";
-    import ExampleBox from "$lib/wikitools/ExampleBox.svelte";
+    import Tooltip from "#lib/wikitools/Tooltip.svelte";
+    import alphabet from '#lib/images/funketikette/alphabet.png';
+    import Keys from "#lib/wikitools/Keys.svelte";
+    import ExampleBox from "#lib/wikitools/ExampleBox.svelte";
 </script>
 
 Grundvoraussetzung für eine gelungene Missionsdurchführung ist eine gute Kommunikation zwischen allen Kräften. Über längere Strecken und Einheiten hinweg nutzt man den Funk. Die Grundzüge von gutem Funken sollten allen Soldaten bekannt sein.

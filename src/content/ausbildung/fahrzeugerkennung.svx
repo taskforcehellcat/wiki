@@ -5,13 +5,13 @@ nav_index: 3
 ---
 
 <script lang="ts">
-    import Tooltip from "$lib/wikitools/Tooltip.svelte";
-    import guide from '$lib/images/fahrzeuge/guide.png';
-    import Slideshow from '$lib/slideshow/Slideshow.svelte';
+    import Tooltip from "#lib/wikitools/Tooltip.svelte";
+    import guide from '#lib/images/fahrzeuge/guide.png';
+    import Slideshow from '#lib/slideshow/Slideshow.svelte';
 
     // main battle tanks
-    import leopard from '$lib/images/fuhrpark/kpz_demo/lA5.jpg';
-    import challenger from '$lib/images/fuhrpark/kpz_demo/Challenger2.jpg';
+    import leopard from '#lib/images/fuhrpark/kpz_demo/lA5.jpg';
+    import challenger from '#lib/images/fuhrpark/kpz_demo/Challenger2.jpg';
 </script>
 
 ## Übersicht
